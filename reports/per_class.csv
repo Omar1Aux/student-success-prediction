@@ -1,0 +1,37 @@
+scenario,model,class,precision,recall,f1,support
+Enrollment,Logistic Regression,Dropout,0.56708861,0.52459016,0.54501217,427
+Enrollment,Logistic Regression,Enrolled,0.34782609,0.13445378,0.19393939,238
+Enrollment,Logistic Regression,Graduate,0.62187872,0.78883861,0.69547872,663
+Enrollment,Decision Tree,Dropout,0.40399002,0.37939110,0.39130435,427
+Enrollment,Decision Tree,Enrolled,0.25446429,0.23949580,0.24675325,238
+Enrollment,Decision Tree,Graduate,0.56187767,0.59577677,0.57833089,663
+Enrollment,Random Forest,Dropout,0.55308642,0.52459016,0.53846154,427
+Enrollment,Random Forest,Enrolled,0.39655172,0.09663866,0.15540541,238
+Enrollment,Random Forest,Graduate,0.61849711,0.80693816,0.70026178,663
+Semester 1,Logistic Regression,Dropout,0.71395349,0.71896956,0.71645274,427
+Semester 1,Logistic Regression,Enrolled,0.45454545,0.25210084,0.32432432,238
+Semester 1,Logistic Regression,Graduate,0.76370757,0.88235294,0.81875437,663
+Semester 1,Decision Tree,Dropout,0.62591687,0.59953162,0.61244019,427
+Semester 1,Decision Tree,Enrolled,0.28044280,0.31932773,0.29862475,238
+Semester 1,Decision Tree,Graduate,0.73765432,0.72096531,0.72921434,663
+Semester 1,Random Forest,Dropout,0.70883055,0.69555035,0.70212766,427
+Semester 1,Random Forest,Enrolled,0.50617284,0.17226891,0.25705329,238
+Semester 1,Random Forest,Graduate,0.73067633,0.91251885,0.81153588,663
+Semester 2,Logistic Regression,Dropout,0.75490196,0.72131148,0.73772455,427
+Semester 2,Logistic Regression,Enrolled,0.48125000,0.32352941,0.38693467,238
+Semester 2,Logistic Regression,Graduate,0.78421053,0.89894419,0.83766690,663
+Semester 2,Decision Tree,Dropout,0.65068493,0.66744731,0.65895954,427
+Semester 2,Decision Tree,Enrolled,0.33864542,0.35714286,0.34764826,238
+Semester 2,Decision Tree,Graduate,0.80751174,0.77828054,0.79262673,663
+Semester 2,Random Forest,Dropout,0.76732673,0.72599532,0.74608905,427
+Semester 2,Random Forest,Enrolled,0.54237288,0.26890756,0.35955056,238
+Semester 2,Random Forest,Graduate,0.77667494,0.94419306,0.85228046,663
+Full benchmark,Logistic Regression,Dropout,0.79075426,0.76112412,0.77565632,427
+Full benchmark,Logistic Regression,Enrolled,0.51612903,0.40336134,0.45283019,238
+Full benchmark,Logistic Regression,Graduate,0.80848153,0.89140271,0.84791966,663
+Full benchmark,Decision Tree,Dropout,0.67264574,0.70257611,0.68728522,427
+Full benchmark,Decision Tree,Enrolled,0.35193133,0.34453782,0.34819533,238
+Full benchmark,Decision Tree,Graduate,0.79198767,0.77526395,0.78353659,663
+Full benchmark,Random Forest,Dropout,0.78997613,0.77517564,0.78250591,427
+Full benchmark,Random Forest,Enrolled,0.62962963,0.28571429,0.39306358,238
+Full benchmark,Random Forest,Graduate,0.78027466,0.94268477,0.85382514,663

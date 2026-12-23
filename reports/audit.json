@@ -1,0 +1,63 @@
+{
+  "rows": 4424,
+  "columns": 37,
+  "missing_values": 0,
+  "duplicate_rows": 0,
+  "duplicate_feature_vectors": 0,
+  "class_counts": {
+    "Graduate": 2209,
+    "Dropout": 1421,
+    "Enrolled": 794
+  },
+  "review_flags": {
+    "1st_semester_without_evaluations_above_enrolled": 0,
+    "2nd_semester_without_evaluations_above_enrolled": 3
+  },
+  "source_sha256": "3ef126de5cefff26eb11fbb4237f1a1401cb64b488e2f1d598c23cedeb4c45ae",
+  "verified_uci_release": true,
+  "seed": 42,
+  "train": {
+    "Dropout": 994,
+    "Enrolled": 556,
+    "Graduate": 1546
+  },
+  "test": {
+    "Dropout": 427,
+    "Enrolled": 238,
+    "Graduate": 663
+  },
+  "test_only_categories": {
+    "Marital status": 0,
+    "Application mode": 0,
+    "Application order": 0,
+    "Course": 0,
+    "Previous qualification": 0,
+    "Nacionality": 4,
+    "Mother's qualification": 1,
+    "Father's qualification": 2,
+    "Mother's occupation": 1,
+    "Father's occupation": 6
+  },
+  "scenarios": {
+    "Enrollment": {
+      "inputs": 18,
+      "shared_feature_vectors": 0,
+      "encoded": 222
+    },
+    "Semester 1": {
+      "inputs": 24,
+      "shared_feature_vectors": 0,
+      "encoded": 228
+    },
+    "Semester 2": {
+      "inputs": 30,
+      "shared_feature_vectors": 0,
+      "encoded": 234
+    },
+    "Full benchmark": {
+      "inputs": 36,
+      "shared_feature_vectors": 0,
+      "encoded": 240
+    }
+  }
+}

@@ -1,0 +1,37 @@
+feature,role,distinct_values,first_included
+Daytime/evening attendance,binary,2,Enrollment
+Displaced,binary,2,Enrollment
+Educational special needs,binary,2,Enrollment
+Gender,binary,2,Enrollment
+International,binary,2,Enrollment
+Debtor,binary,2,Full benchmark
+Tuition fees up to date,binary,2,Full benchmark
+Scholarship holder,binary,2,Full benchmark
+Marital status,categorical,6,Enrollment
+Application mode,categorical,18,Enrollment
+Application order,categorical,8,Enrollment
+Course,categorical,17,Enrollment
+Previous qualification,categorical,17,Enrollment
+Nacionality,categorical,21,Enrollment
+Mother's qualification,categorical,29,Enrollment
+Father's qualification,categorical,34,Enrollment
+Mother's occupation,categorical,32,Enrollment
+Father's occupation,categorical,46,Enrollment
+Previous qualification (grade),numeric,101,Enrollment
+Admission grade,numeric,620,Enrollment
+Age at enrollment,numeric,46,Enrollment
+Curricular units 1st sem (credited),numeric,21,Semester 1
+Curricular units 1st sem (enrolled),numeric,23,Semester 1
+Curricular units 1st sem (evaluations),numeric,35,Semester 1
+Curricular units 1st sem (approved),numeric,23,Semester 1
+Curricular units 1st sem (grade),numeric,805,Semester 1
+Curricular units 1st sem (without evaluations),numeric,11,Semester 1
+Curricular units 2nd sem (credited),numeric,19,Semester 2
+Curricular units 2nd sem (enrolled),numeric,22,Semester 2
+Curricular units 2nd sem (evaluations),numeric,30,Semester 2
+Curricular units 2nd sem (approved),numeric,20,Semester 2
+Curricular units 2nd sem (grade),numeric,786,Semester 2
+Curricular units 2nd sem (without evaluations),numeric,10,Semester 2
+Unemployment rate,numeric,10,Full benchmark
+Inflation rate,numeric,9,Full benchmark
+GDP,numeric,10,Full benchmark

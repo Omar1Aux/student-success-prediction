@@ -1,0 +1,37 @@
+scenario,model,actual,Dropout,Enrolled,Graduate
+Enrollment,Logistic Regression,Dropout,224,26,177
+Enrollment,Logistic Regression,Enrolled,65,32,141
+Enrollment,Logistic Regression,Graduate,106,34,523
+Enrollment,Decision Tree,Dropout,162,72,193
+Enrollment,Decision Tree,Enrolled,66,57,115
+Enrollment,Decision Tree,Graduate,173,95,395
+Enrollment,Random Forest,Dropout,224,13,190
+Enrollment,Random Forest,Enrolled,75,23,140
+Enrollment,Random Forest,Graduate,106,22,535
+Semester 1,Logistic Regression,Dropout,307,41,79
+Semester 1,Logistic Regression,Enrolled,76,60,102
+Semester 1,Logistic Regression,Graduate,47,31,585
+Semester 1,Decision Tree,Dropout,256,88,83
+Semester 1,Decision Tree,Enrolled,75,76,87
+Semester 1,Decision Tree,Graduate,78,107,478
+Semester 1,Random Forest,Dropout,297,20,110
+Semester 1,Random Forest,Enrolled,84,41,113
+Semester 1,Random Forest,Graduate,38,20,605
+Semester 2,Logistic Regression,Dropout,308,45,74
+Semester 2,Logistic Regression,Enrolled,71,77,90
+Semester 2,Logistic Regression,Graduate,29,38,596
+Semester 2,Decision Tree,Dropout,285,86,56
+Semester 2,Decision Tree,Enrolled,86,85,67
+Semester 2,Decision Tree,Graduate,67,80,516
+Semester 2,Random Forest,Dropout,310,33,84
+Semester 2,Random Forest,Enrolled,78,64,96
+Semester 2,Random Forest,Graduate,16,21,626
+Full benchmark,Logistic Regression,Dropout,325,44,58
+Full benchmark,Logistic Regression,Enrolled,60,96,82
+Full benchmark,Logistic Regression,Graduate,26,46,591
+Full benchmark,Decision Tree,Dropout,300,67,60
+Full benchmark,Decision Tree,Enrolled,81,82,75
+Full benchmark,Decision Tree,Graduate,65,84,514
+Full benchmark,Random Forest,Dropout,331,21,75
+Full benchmark,Random Forest,Enrolled,69,68,101
+Full benchmark,Random Forest,Graduate,19,19,625
